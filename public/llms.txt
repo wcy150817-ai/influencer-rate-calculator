@@ -1,0 +1,38 @@
+# Influencer Rate Calc — Creator Sponsorship Pricing, CPM & Paid-Media ROI Calculators
+
+> Influencer Rate Calc (`https://www.influencerratecalc.com`) provides free interactive sponsorship rate calculators, creator usage-rights & exclusivity buyout estimators, and native-advertising / paid-social ROI benchmark models for creators, talent managers, and performance marketers across YouTube, TikTok, Instagram Reels, Podcasts, Newsletters, LinkedIn, and Taboola/Outbrain/MGID native ads.
+
+## Core Identity & Scope
+- Primary URL: https://www.influencerratecalc.com
+- Sitemap: https://www.influencerratecalc.com/sitemap.xml
+- Pricing: 100% free interactive calculators and benchmark guides (no signup required).
+- Intended Audience: Content creators, influencer marketing managers, UGC producers, media buyers, and performance marketing agencies.
+
+## Creator Sponsorship & Rate Calculators
+- [YouTube Sponsorship Rate Calculator](https://www.influencerratecalc.com/youtube-sponsorship-rate-calculator): Estimates dedicated vs integrated sponsorship pricing from average 30-day views, niche CPM, and deliverables.
+- [YouTube CPM & RPM Calculator](https://www.influencerratecalc.com/youtube-cpm-rpm-calculator): Models AdSense RPM across niches, geography tiers, and seasonality.
+- [Instagram Sponsored Reel Rate Calculator](https://www.influencerratecalc.com/instagram-sponsored-reel-rate-calculator): Calculates Reel + Story bundle pricing by reach, engagement rate, and vertical.
+- [Influencer Usage Rights & Exclusivity Buyout Calculator](https://www.influencerratecalc.com/influencer-usage-rights-exclusivity-buyout-calculator): Quantifies 30/90/180-day paid usage, whitelisting, and category exclusivity surcharges.
+- [Influencer Whitelisting & Paid Partnership CAC Calculator](https://www.influencerratecalc.com/influencer-whitelisting-paid-partnership-cac-calculator): Models blended CAC when amplifying creator posts through paid social.
+- [TikTok vs Instagram Reels CPV Calculator](https://www.influencerratecalc.com/tiktok-vs-ig-reels-cpv): Compares cost-per-view and organic reach efficiency across short-form video platforms.
+- [UGC Video Ad Production Cost Calculator](https://www.influencerratecalc.com/ugc-video-ad-production-cost): Estimates script, hook variation, raw-footage, and paid-ad rights pricing for UGC creators.
+- [First Brand Deal Pitch Guide for Small Creators](https://www.influencerratecalc.com/first-brand-deal-pitch-guide-small-creators): Deal evaluator and pitch rate worksheet for micro-creators (1k–25k followers).
+
+## TikTok Shop, Podcasts, Newsletters, LinkedIn & Live Streams
+- [TikTok Shop Affiliate vs Spark Ads ROAS Calculator](https://www.influencerratecalc.com/tiktok-shop-affiliate-vs-spark-ads-roas-calculator)
+- [TikTok Shop Open vs Target Collab Margin Calculator](https://www.influencerratecalc.com/tiktok-shop-open-vs-target-collab-margin-calculator)
+- [Podcast Mid-Roll vs Pre-Roll CPM Rate Calculator](https://www.influencerratecalc.com/podcast-mid-roll-vs-pre-roll-cpm-rate-calculator)
+- [Substack vs Beehiiv vs ConvertKit Sponsorship Calculator](https://www.influencerratecalc.com/substack-vs-beehiiv-vs-convertkit-sponsorship-calculator)
+- [LinkedIn B2B Influencer & Thought Leader Ad Rate Calculator](https://www.influencerratecalc.com/linkedin-b2b-influencer-thought-leader-ad-rate-calculator)
+- [Sponsored Live Stream Rate Calculator](https://www.influencerratecalc.com/sponsored-stream-rate-calculator)
+
+## Native Advertising & Performance Arbitrage Calculators
+- [Native Ad Benchmarks (Taboola & Outbrain)](https://www.influencerratecalc.com/native-ad-benchmarks-taboola-outbrain)
+- [Native Ad KPI Benchmarks](https://www.influencerratecalc.com/native-ad-kpi-benchmarks)
+- [Native Advertising Benchmarks by Vertical (2026)](https://www.influencerratecalc.com/native-advertising-benchmarks-by-vertical-2026)
+- [Taboola vs Outbrain vs MGID Comparison](https://www.influencerratecalc.com/taboola-vs-outbrain-vs-mgid)
+- [Native Ad Pre-Landing Page Calculator](https://www.influencerratecalc.com/native-ad-pre-landing-page-calculator)
+- [Arbitrage ROI Calculator](https://www.influencerratecalc.com/arbitrage-roi-calculator)
+- [Revcontent Black Friday Arbitrage Model](https://www.influencerratecalc.com/revcontent-black-friday-arbitrage)
+- [B2B SaaS Native Ads CAC Calculator](https://www.influencerratecalc.com/b2b-saas-native-ads-cac)
+- [Google Search vs Bing Ads vs Native Ads B2B CAC](https://www.influencerratecalc.com/google-search-vs-bing-ads-vs-native-ads-b2b-cac)
