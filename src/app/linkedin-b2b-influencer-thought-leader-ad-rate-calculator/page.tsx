@@ -203,13 +203,13 @@ export default function LinkedInB2bCreatorRatePage() {
           <div
             dangerouslySetInnerHTML={{
               __html:
-                '<a href="https://bbux.me/JarM9Y92E" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#0a66c2;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Explore LinkedIn B2B Marketing &amp; Talent Solutions (CPC) &rarr;</a>',
+                '<a href="https://bbux.me/JarM9Y92E" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#0a66c2;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Explore LinkedIn B2B Marketing &amp; Talent Solutions &rarr;</a>',
             }}
           />
           <div
             dangerouslySetInnerHTML={{
               __html:
-                '<a href="https://bbux.me/r9xBvo61g" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#0f172a;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Hire LinkedIn Ghostwriters, Carousel Designers &amp; B2B Ad Buyers on Fiverr (CPS) &rarr;</a>',
+                '<a href="https://bbux.me/X9xA3jda0" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#0f172a;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Build High-Converting Ad Landing Pages with Instapage &rarr;</a>',
             }}
           />
         </div>
@@ -413,13 +413,13 @@ export default function LinkedInB2bCreatorRatePage() {
           <div
             dangerouslySetInnerHTML={{
               __html:
-                '<a href="https://bbux.me/JarM9Y92E" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#0a66c2;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Launch B2B Campaigns &amp; Thought Leader Ads on LinkedIn (CPC) &rarr;</a>',
+                '<a href="https://bbux.me/JarM9Y92E" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#0a66c2;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Launch B2B Campaigns &amp; Thought Leader Ads on LinkedIn &rarr;</a>',
             }}
           />
           <div
             dangerouslySetInnerHTML={{
               __html:
-                '<a href="https://bbux.me/r9xBvo61g" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#0f172a;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Hire B2B LinkedIn Content Strategists &amp; ABM Ad Specialists on Fiverr (CPS) &rarr;</a>',
+                '<a href="https://bbux.me/X9xA3jda0" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#0f172a;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Build High-Converting Ad Landing Pages with Instapage &rarr;</a>',
             }}
           />
         </div>

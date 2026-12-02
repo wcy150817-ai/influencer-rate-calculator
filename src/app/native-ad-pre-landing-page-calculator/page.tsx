@@ -142,19 +142,19 @@ export default function NativeAdPreLandingPageCalculatorPage() {
           <div
             dangerouslySetInnerHTML={{
               __html:
-                '<a href="https://bbux.me/P9xAgpccg" target="_blank" rel="sponsored noopener" style="display:inline-block;color:#ffffff !important;background:#4f46e5;padding:14px 22px;border-radius:10px;font-weight:700;font-size:0.92rem;text-decoration:none;text-align:center;">Build High-Converting Pre-Landers in Unbounce (CPS) &rarr;</a>',
+                '<a href="https://bbux.me/P9xAgpccg" target="_blank" rel="sponsored noopener" style="display:inline-block;color:#ffffff !important;background:#4f46e5;padding:14px 22px;border-radius:10px;font-weight:700;font-size:0.92rem;text-decoration:none;text-align:center;">Build High-Converting Pre-Landers in Unbounce &rarr;</a>',
             }}
           />
           <div
             dangerouslySetInnerHTML={{
               __html:
-                '<a href="https://bbux.me/X9xA3jda0" target="_blank" rel="sponsored noopener" style="display:inline-block;color:#ffffff !important;background:#111111;padding:14px 22px;border-radius:10px;font-weight:700;font-size:0.92rem;text-decoration:none;text-align:center;">Scale Ad-to-Page Advertorials on Instapage (CPS) &rarr;</a>',
+                '<a href="https://bbux.me/X9xA3jda0" target="_blank" rel="sponsored noopener" style="display:inline-block;color:#ffffff !important;background:#111111;padding:14px 22px;border-radius:10px;font-weight:700;font-size:0.92rem;text-decoration:none;text-align:center;">Scale Ad-to-Page Advertorials on Instapage &rarr;</a>',
             }}
           />
           <div
             dangerouslySetInnerHTML={{
               __html:
-                '<a href="https://bbux.me/r9xBvo61g" target="_blank" rel="sponsored noopener" style="display:inline-block;color:#ffffff !important;background:#0f766e;padding:14px 22px;border-radius:10px;font-weight:700;font-size:0.92rem;text-decoration:none;text-align:center;">Hire VSL Editors &amp; Copywriters on Fiverr &rarr;</a>',
+                '<a href="https://bbux.me/X9xA3jda0" target="_blank" rel="sponsored noopener" style="display:inline-block;color:#ffffff !important;background:#0f766e;padding:14px 22px;border-radius:10px;font-weight:700;font-size:0.92rem;text-decoration:none;text-align:center;">Build High-Converting Ad Landing Pages with Instapage &rarr;</a>',
             }}
           />
         </div>

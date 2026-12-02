@@ -202,13 +202,13 @@ export default function PodcastCpmCalculatorPage() {
           <div
             dangerouslySetInnerHTML={{
               __html:
-                '<a href="https://bbux.me/r9xBvo61g" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#4f46e5;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Hire Podcast Audio Engineers, Video Simulcast Editors &amp; Ad Producers on Fiverr (CPS) &rarr;</a>',
+                '<a href="https://bbux.me/W9xzd5JT" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#4f46e5;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Build &amp; Monetize Your Creator Email Funnel with GetResponse &rarr;</a>',
             }}
           />
           <div
             dangerouslySetInnerHTML={{
               __html:
-                '<a href="https://bbux.me/JarLdlZPa" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#0f172a;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Browse Podcast Media Kit Designers &amp; Sponsorship Outreach Specialists on Fiverr (CPC) &rarr;</a>',
+                '<a href="https://bbux.me/JarLdlZPa" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#0f172a;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Browse Podcast Media Kit Designers &amp; Sponsorship Outreach Specialists on Fiverr &rarr;</a>',
             }}
           />
         </div>
@@ -409,13 +409,13 @@ export default function PodcastCpmCalculatorPage() {
           <div
             dangerouslySetInnerHTML={{
               __html:
-                '<a href="https://bbux.me/r9xBvo61g" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#4f46e5;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Hire Podcast Editors, Show Notes Writers &amp; Video Clip Producers on Fiverr (CPS) &rarr;</a>',
+                '<a href="https://bbux.me/W9xzd5JT" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#4f46e5;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Build &amp; Monetize Your Creator Email Funnel with GetResponse &rarr;</a>',
             }}
           />
           <div
             dangerouslySetInnerHTML={{
               __html:
-                '<a href="https://bbux.me/JarLdlZPa" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#0f172a;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Book Podcast Ad Script Copywriters &amp; Sponsorship Managers on Fiverr (CPC) &rarr;</a>',
+                '<a href="https://bbux.me/JarLdlZPa" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#0f172a;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Book Podcast Ad Script Copywriters &amp; Sponsorship Managers on Fiverr &rarr;</a>',
             }}
           />
         </div>

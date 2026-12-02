@@ -208,7 +208,7 @@ export default function InstagramSponsoredReelRateCalculatorPage() {
           <div
             dangerouslySetInnerHTML={{
               __html:
-                '<a href="https://bbux.me/r9xBvo61g" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#4f46e5;color:#ffffff !important;font-weight:700;padding:10px 16px;border-radius:8px;text-decoration:none;font-size:0.85rem;">Browse Reels Editors on Fiverr &rarr;</a>',
+                '<a href="https://bbux.me/P9xAgpccg" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#4f46e5;color:#ffffff !important;font-weight:700;padding:10px 16px;border-radius:8px;text-decoration:none;font-size:0.85rem;">Build High-Converting Creator Sponsor &amp; Campaign Pages on Unbounce &rarr;</a>',
             }}
           />
         </div>
@@ -726,7 +726,7 @@ export default function InstagramSponsoredReelRateCalculatorPage() {
           <div
             dangerouslySetInnerHTML={{
               __html:
-                '<a href="https://bbux.me/r9xBvo61g" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#4f46e5;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:8px;text-decoration:none;font-size:0.88rem;text-align:center;">Hire Reels &amp; UGC Editors on Fiverr &rarr;</a>',
+                '<a href="https://bbux.me/P9xAgpccg" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#4f46e5;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:8px;text-decoration:none;font-size:0.88rem;text-align:center;">Build High-Converting Creator Sponsor &amp; Campaign Pages on Unbounce &rarr;</a>',
             }}
           />
           <div

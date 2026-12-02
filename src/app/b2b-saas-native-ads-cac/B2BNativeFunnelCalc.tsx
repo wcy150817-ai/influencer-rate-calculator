@@ -188,15 +188,13 @@ export default function B2BNativeFunnelCalc() {
             </div>
           </div>
           <a
-            href="https://bbux.me/r9xBvo61g"
+            href="https://bbux.me/X9xA3jda0"
             target="_blank"
             rel="sponsored noopener noreferrer"
             data-style="color:#ffffff !important"
             style={{ color: "#ffffff" }}
             className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl text-sm transition shadow-lg shadow-emerald-900/30 whitespace-nowrap w-full sm:w-auto"
-          >
-            Hire Native Pre-Lander Copywriters on Fiverr &rarr;
-          </a>
+          >Build High-Converting Ad Landing Pages with Instapage &rarr;</a>
         </div>
       </div>
     </div>

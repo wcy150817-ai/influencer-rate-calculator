@@ -192,7 +192,7 @@ export default function ArbitrageCalculator() {
       </p>
 
       <div className="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-        <Field id="cpc" label="Cost per click (CPC)" prefix="$" hint="What the ad network charges you per click." value={raw.cpc} onChange={set('cpc')} />
+        <Field id="cpc" label="Cost per click" prefix="$" hint="What the ad network charges you per click." value={raw.cpc} onChange={set('cpc')} />
         <Field id="ctr" label="Landing-page CTR" suffix="%" hint="Share of ad clicks that continue from your pre-sell page to the offer." value={raw.ctr} onChange={set('ctr')} />
         {mode === 'epc' ? (
           <Field id="epc" label="Offer EPC" prefix="$" hint="Earnings per click sent to the offer (your network or tracker reports this)." value={raw.epc} onChange={set('epc')} />

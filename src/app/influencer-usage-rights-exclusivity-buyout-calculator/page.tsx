@@ -208,13 +208,13 @@ export default function InfluencerUsageRightsBuyoutPage() {
           <div
             dangerouslySetInnerHTML={{
               __html:
-                '<a href="https://bbux.me/r9xBvo61g" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#4f46e5;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Hire Vetted UGC Creators with Full Paid Ad Usage Rights Included on Fiverr (CPS) &rarr;</a>',
+                '<a href="https://bbux.me/P9xAgpccg" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#4f46e5;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Build High-Converting Creator Sponsor &amp; Campaign Pages on Unbounce &rarr;</a>',
             }}
           />
           <div
             dangerouslySetInnerHTML={{
               __html:
-                '<a href="https://bbux.me/JarLdlZPa" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#0f172a;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Consult Entertainment &amp; Influencer Contract Specialists on Fiverr (CPC) &rarr;</a>',
+                '<a href="https://bbux.me/JarLdlZPa" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#0f172a;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Consult Entertainment &amp; Influencer Contract Specialists on Fiverr &rarr;</a>',
             }}
           />
         </div>
@@ -436,13 +436,13 @@ export default function InfluencerUsageRightsBuyoutPage() {
           <div
             dangerouslySetInnerHTML={{
               __html:
-                '<a href="https://bbux.me/r9xBvo61g" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#4f46e5;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Commission Raw UGC Ad Footage &amp; Hook Bundles on Fiverr (CPS) &rarr;</a>',
+                '<a href="https://bbux.me/P9xAgpccg" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#4f46e5;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Build High-Converting Creator Sponsor &amp; Campaign Pages on Unbounce &rarr;</a>',
             }}
           />
           <div
             dangerouslySetInnerHTML={{
               __html:
-                '<a href="https://bbux.me/JarLdlZPa" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#0f172a;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Hire Direct-Response Video Editors to Remix Raw Creator Footage on Fiverr (CPC) &rarr;</a>',
+                '<a href="https://bbux.me/JarLdlZPa" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#0f172a;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Hire Direct-Response Video Editors to Remix Raw Creator Footage on Fiverr &rarr;</a>',
             }}
           />
         </div>

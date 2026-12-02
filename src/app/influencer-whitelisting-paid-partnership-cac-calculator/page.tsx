@@ -210,13 +210,13 @@ export default function InfluencerWhitelistingCacPage() {
           <div
             dangerouslySetInnerHTML={{
               __html:
-                '<a href="https://bbux.me/r9xBvo61g" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#4f46e5;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Hire Vetted UGC Creators &amp; Paid Social Ad Editors on Fiverr (CPS) &rarr;</a>',
+                '<a href="https://bbux.me/X9xA3jda0" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#4f46e5;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Build High-Converting Ad Landing Pages with Instapage &rarr;</a>',
             }}
           />
           <div
             dangerouslySetInnerHTML={{
               __html:
-                '<a href="https://bbux.me/JarLdlZPa" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#0f172a;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Browse Influencer Marketing &amp; Whitelisting Specialists on Fiverr (CPC) &rarr;</a>',
+                '<a href="https://bbux.me/JarLdlZPa" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#0f172a;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Browse Influencer Marketing &amp; Whitelisting Specialists on Fiverr &rarr;</a>',
             }}
           />
         </div>
@@ -574,13 +574,13 @@ export default function InfluencerWhitelistingCacPage() {
           <div
             dangerouslySetInnerHTML={{
               __html:
-                '<a href="https://bbux.me/r9xBvo61g" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#4f46e5;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Book Direct-Response UGC Creators &amp; Hook Editors on Fiverr (CPS) &rarr;</a>',
+                '<a href="https://bbux.me/X9xA3jda0" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#4f46e5;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Build High-Converting Ad Landing Pages with Instapage &rarr;</a>',
             }}
           />
           <div
             dangerouslySetInnerHTML={{
               __html:
-                '<a href="https://bbux.me/JarLdlZPa" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#0f172a;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Compare Freelance Meta &amp; TikTok Whitelisting Buyers on Fiverr (CPC) &rarr;</a>',
+                '<a href="https://bbux.me/JarLdlZPa" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#0f172a;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Compare Freelance Meta &amp; TikTok Whitelisting Buyers on Fiverr &rarr;</a>',
             }}
           />
         </div>

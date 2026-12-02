@@ -160,7 +160,7 @@ export default function YouTubeCpmRpmCalculatorPage() {
             <div
               dangerouslySetInnerHTML={{
                 __html:
-                  '<a href="https://bbux.me/r9xBvo61g" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#059669;color:#ffffff !important;padding:12px 20px;border-radius:10px;font-weight:700;text-decoration:none;font-size:0.92rem;">Hire YouTube Video Editors &amp; Thumbnail Designers on Fiverr</a>',
+                  '<a href="https://bbux.me/P9xAgpccg" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#059669;color:#ffffff !important;padding:12px 20px;border-radius:10px;font-weight:700;text-decoration:none;font-size:0.92rem;">Build High-Converting Creator Sponsor &amp; Campaign Pages on Unbounce &rarr;</a>',
               }}
             />
             <div
@@ -329,7 +329,7 @@ export default function YouTubeCpmRpmCalculatorPage() {
             <div
               dangerouslySetInnerHTML={{
                 __html:
-                  '<a href="https://bbux.me/r9xBvo61g" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#059669;color:#ffffff !important;padding:12px 20px;border-radius:10px;font-weight:700;text-decoration:none;font-size:0.92rem;">Find High-Retention YouTube Editors on Fiverr</a>',
+                  '<a href="https://bbux.me/P9xAgpccg" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#059669;color:#ffffff !important;padding:12px 20px;border-radius:10px;font-weight:700;text-decoration:none;font-size:0.92rem;">Build High-Converting Creator Sponsor &amp; Campaign Pages on Unbounce &rarr;</a>',
               }}
             />
             <div

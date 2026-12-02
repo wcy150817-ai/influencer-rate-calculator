@@ -67,7 +67,7 @@ const jsonLd = {
 };
 
 const CTA_HTML =
-  `<a href="https://bbux.me/r9xBvo61g" target="_blank" rel="sponsored noopener" style="display:inline-block;color:#ffffff !important;background:#1DBF73;padding:14px 24px;border-radius:8px;font-weight:700;text-decoration:none;">Hire a Stream Overlay or Media Kit Designer on Fiverr</a>` +
+  `<a href="https://bbux.me/P9xAgpccg" target="_blank" rel="sponsored noopener" style="display:inline-block;color:#ffffff !important;background:#1DBF73;padding:14px 24px;border-radius:8px;font-weight:700;text-decoration:none;">Build High-Converting Creator Sponsor &amp; Campaign Pages on Unbounce &rarr;</a>` +
   `<a href="https://bbux.me/jarM2gv4z" target="_blank" rel="sponsored noopener" style="display:inline-block;color:#ffffff !important;background:#111111;padding:14px 24px;border-radius:8px;font-weight:700;text-decoration:none;">Browse Logitech Streaming Webcams &amp; Mics</a>`;
 
 const h2 = "text-2xl font-bold mt-10 mb-3 text-gray-900";

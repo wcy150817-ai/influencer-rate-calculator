@@ -218,13 +218,13 @@ export default function NativeBenchmarksByVerticalPage() {
           <div
             dangerouslySetInnerHTML={{
               __html:
-                '<a href="https://bbux.me/r9xBvo61g" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#4f46e5;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Hire Native Ad Advertorial Copywriters &amp; Media Buyers on Fiverr (CPS) &rarr;</a>',
+                '<a href="https://bbux.me/X9xA3jda0" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#4f46e5;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Build High-Converting Ad Landing Pages with Instapage &rarr;</a>',
             }}
           />
           <div
             dangerouslySetInnerHTML={{
               __html:
-                '<a href="https://bbux.me/JarLdlZPa" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#0f172a;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Browse Verified Taboola, Outbrain &amp; Landing Page CRO Experts on Fiverr (CPC) &rarr;</a>',
+                '<a href="https://bbux.me/JarLdlZPa" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#0f172a;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Browse Verified Taboola, Outbrain &amp; Landing Page CRO Experts on Fiverr &rarr;</a>',
             }}
           />
         </div>
@@ -250,7 +250,7 @@ export default function NativeBenchmarksByVerticalPage() {
             Unlike paid search (where users type explicit commercial keywords) or paid social (where
             ad networks rely on deep behavioral lookalike graphs), native discovery networks sell
             publisher real estate on a <strong>viewable impression (vCPM)</strong> auction model
-            while billing advertisers on a <strong>Cost Per Click (CPC)</strong> basis. That means
+            while billing advertisers on a <strong>Cost Per Click</strong> basis. That means
             every vertical competes inside the exact same publisher widget auction governed by six
             deterministic equations:
           </p>
@@ -469,13 +469,13 @@ export default function NativeBenchmarksByVerticalPage() {
           <div
             dangerouslySetInnerHTML={{
               __html:
-                '<a href="https://bbux.me/r9xBvo61g" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#4f46e5;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Order High-Converting Native Advertorials &amp; Pre-Landers on Fiverr (CPS) &rarr;</a>',
+                '<a href="https://bbux.me/X9xA3jda0" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#4f46e5;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Build High-Converting Ad Landing Pages with Instapage &rarr;</a>',
             }}
           />
           <div
             dangerouslySetInnerHTML={{
               __html:
-                '<a href="https://bbux.me/JarLdlZPa" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#0f172a;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Hire Freelance Server-to-Server Tracking &amp; Native Ad Specialists on Fiverr (CPC) &rarr;</a>',
+                '<a href="https://bbux.me/JarLdlZPa" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#0f172a;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Hire Freelance Server-to-Server Tracking &amp; Native Ad Specialists on Fiverr &rarr;</a>',
             }}
           />
         </div>

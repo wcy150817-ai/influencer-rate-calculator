@@ -146,9 +146,9 @@ export default function TikTokShopAffiliateVsSparkAdsPage() {
           </p>
 
           <div className="flex flex-wrap gap-3 my-6">
-            <div dangerouslySetInnerHTML={{ __html: '<a href="https://bbux.me/r9xBvo61g" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#059669;color:#ffffff !important;font-weight:700;padding:12px 20px;border-radius:10px;text-decoration:none;font-size:14px;">Hire TikTok Shop UGC Creators &amp; Ad Editors on Fiverr (CPS) &rarr;</a>' }} />
-            <div dangerouslySetInnerHTML={{ __html: '<a href="https://bbux.me/P9xAgpccg" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#4f46e5;color:#ffffff !important;font-weight:700;padding:12px 20px;border-radius:10px;text-decoration:none;font-size:14px;">Build High-Converting External TikTok Landing Pages on Unbounce (CPS) &rarr;</a>' }} />
-            <div dangerouslySetInnerHTML={{ __html: '<a href="https://bbux.me/X9xA3jda0" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#0f172a;color:#ffffff !important;font-weight:700;padding:12px 20px;border-radius:10px;text-decoration:none;font-size:14px;">Scale Mobile Ad Funnels with Instapage (CPS) &rarr;</a>' }} />
+            <div dangerouslySetInnerHTML={{ __html: '<a href="https://bbux.me/X9xA3jda0" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#059669;color:#ffffff !important;font-weight:700;padding:12px 20px;border-radius:10px;text-decoration:none;font-size:14px;">Build High-Converting Ad Landing Pages with Instapage &rarr;</a>' }} />
+            <div dangerouslySetInnerHTML={{ __html: '<a href="https://bbux.me/P9xAgpccg" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#4f46e5;color:#ffffff !important;font-weight:700;padding:12px 20px;border-radius:10px;text-decoration:none;font-size:14px;">Build High-Converting External TikTok Landing Pages on Unbounce &rarr;</a>' }} />
+            <div dangerouslySetInnerHTML={{ __html: '<a href="https://bbux.me/X9xA3jda0" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#0f172a;color:#ffffff !important;font-weight:700;padding:12px 20px;border-radius:10px;text-decoration:none;font-size:14px;">Scale Mobile Ad Funnels with Instapage &rarr;</a>' }} />
           </div>
         </section>
 
@@ -281,8 +281,8 @@ export default function TikTokShopAffiliateVsSparkAdsPage() {
           </ol>
 
           <div className="flex flex-wrap gap-3 my-6">
-            <div dangerouslySetInnerHTML={{ __html: '<a href="https://bbux.me/r9xBvo61g" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#059669;color:#ffffff !important;font-weight:700;padding:12px 20px;border-radius:10px;text-decoration:none;font-size:14px;">Book Vetted TikTok Shop Video Editors on Fiverr (CPS) &rarr;</a>' }} />
-            <div dangerouslySetInnerHTML={{ __html: '<a href="https://bbux.me/P9xAgpccg" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#4f46e5;color:#ffffff !important;font-weight:700;padding:12px 20px;border-radius:10px;text-decoration:none;font-size:14px;">Launch A/B Tested Pre-Sell Pages on Unbounce (CPS) &rarr;</a>' }} />
+            <div dangerouslySetInnerHTML={{ __html: '<a href="https://bbux.me/X9xA3jda0" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#059669;color:#ffffff !important;font-weight:700;padding:12px 20px;border-radius:10px;text-decoration:none;font-size:14px;">Build High-Converting Ad Landing Pages with Instapage &rarr;</a>' }} />
+            <div dangerouslySetInnerHTML={{ __html: '<a href="https://bbux.me/P9xAgpccg" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#4f46e5;color:#ffffff !important;font-weight:700;padding:12px 20px;border-radius:10px;text-decoration:none;font-size:14px;">Launch A/B Tested Pre-Sell Pages on Unbounce &rarr;</a>' }} />
             <div dangerouslySetInnerHTML={{ __html: '<a href="https://bbux.me/WarLXD1C" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#0284c7;color:#ffffff !important;font-weight:700;padding:12px 20px;border-radius:10px;text-decoration:none;font-size:14px;">Master Performance Marketing Analytics on Coursera &rarr;</a>' }} />
           </div>
         </section>

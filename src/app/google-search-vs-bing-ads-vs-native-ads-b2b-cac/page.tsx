@@ -143,7 +143,7 @@ export default function GoogleVsBingVsNativeB2bPage() {
             Google Search vs Microsoft Bing Ads vs Native Ads: B2B Lead Gen CPC &amp; Quality Comparison (2026)
           </h1>
           <p className="text-slate-200 text-base sm:text-lg leading-relaxed">
-            In B2B lead generation, judging a traffic channel by raw <strong>Cost Per Click (CPC)</strong>{" "}
+            In B2B lead generation, judging a traffic channel by raw <strong>Cost Per Click</strong>{" "}
             or raw <strong>Cost Per Lead (CPL)</strong> is a recipe for burning budget on student
             emails and non-decision-makers. What actually determines pipeline ROI is{" "}
             <strong>Cost Per Sales-Qualified Lead (Cost/SQL)</strong> and{" "}
@@ -190,13 +190,13 @@ export default function GoogleVsBingVsNativeB2bPage() {
           <div
             dangerouslySetInnerHTML={{
               __html:
-                '<a href="https://bbux.me/P9xAgpccg" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#4f46e5;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Build High-Converting B2B Search &amp; Native Landing Pages on Unbounce (CPS) &rarr;</a>',
+                '<a href="https://bbux.me/P9xAgpccg" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#4f46e5;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Build High-Converting B2B Search &amp; Native Landing Pages on Unbounce &rarr;</a>',
             }}
           />
           <div
             dangerouslySetInnerHTML={{
               __html:
-                '<a href="https://bbux.me/r9xBvo61g" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#0f172a;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Hire Verified Google, Bing &amp; Native Media Buyers on Fiverr (CPS) &rarr;</a>',
+                '<a href="https://bbux.me/X9xA3jda0" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#0f172a;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Build High-Converting Ad Landing Pages with Instapage &rarr;</a>',
             }}
           />
           <div
@@ -450,13 +450,13 @@ export default function GoogleVsBingVsNativeB2bPage() {
           <div
             dangerouslySetInnerHTML={{
               __html:
-                '<a href="https://bbux.me/P9xAgpccg" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#4f46e5;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Launch A/B Tested B2B Pre-Landing Pages on Unbounce (CPS) &rarr;</a>',
+                '<a href="https://bbux.me/P9xAgpccg" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#4f46e5;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Launch A/B Tested B2B Pre-Landing Pages on Unbounce &rarr;</a>',
             }}
           />
           <div
             dangerouslySetInnerHTML={{
               __html:
-                '<a href="https://bbux.me/r9xBvo61g" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#0f172a;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Hire B2B Paid Search &amp; CRM Attribution Experts on Fiverr (CPS) &rarr;</a>',
+                '<a href="https://bbux.me/X9xA3jda0" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#0f172a;color:#ffffff !important;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:14px;">Build High-Converting Ad Landing Pages with Instapage &rarr;</a>',
             }}
           />
           <div

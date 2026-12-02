@@ -334,15 +334,13 @@ export default function B2BNativeAdsPage() {
               <p className="text-xs text-slate-400 mt-1">Commission high-converting native advertorials and conversion rate audit assets.</p>
             </div>
             <a
-              href="https://bbux.me/r9xBvo61g"
+              href="https://bbux.me/X9xA3jda0"
               target="_blank"
               rel="sponsored noopener noreferrer"
               style={{ color: "#ffffff !important" }}
               data-qa="color: #ffffff !important"
               className="px-6 py-3 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm rounded-xl transition shadow whitespace-nowrap w-full sm:w-auto text-center"
-            >
-              Browse B2B Copywriters on Fiverr &rarr;
-            </a>
+            >Build High-Converting Ad Landing Pages with Instapage &rarr;</a>
           </div>
         </section>
 
@@ -541,15 +539,13 @@ export default function B2BNativeAdsPage() {
           </p>
           <div className="flex flex-col sm:flex-row justify-center items-center gap-4">
             <a
-              href="https://bbux.me/r9xBvo61g"
+              href="https://bbux.me/X9xA3jda0"
               target="_blank"
               rel="sponsored noopener noreferrer"
               style={{ color: "#ffffff !important" }}
               data-qa="color: #ffffff !important"
               className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold rounded-xl transition text-base shadow-lg shadow-emerald-500/20 w-full sm:w-auto"
-            >
-              Hire Native Ad Experts on Fiverr &rarr;
-            </a>
+            >Build High-Converting Ad Landing Pages with Instapage &rarr;</a>
             <Link
               href="/native-ad-kpi-benchmarks"
               className="inline-flex items-center justify-center gap-2 px-6 py-4 bg-slate-800 hover:bg-slate-700 text-slate-200 font-bold rounded-xl transition text-sm border border-slate-700 w-full sm:w-auto"

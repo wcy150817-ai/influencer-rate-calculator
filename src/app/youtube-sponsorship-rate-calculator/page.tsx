@@ -82,7 +82,7 @@ export default function YouTubeSponsorshipCalculatorPage() {
     })),
   };
 
-  const fiverrAffiliateHtml = `<a href="https://bbux.me/r9xBvo61g" target="_blank" rel="sponsored noopener" style="display:inline-block;color:#ffffff !important;background:#111111;padding:14px 28px;border-radius:12px;font-weight:700;text-decoration:none;text-align:center;box-sizing:border-box;max-width:100%;">Hire Freelance Video Editors &amp; Producers on Fiverr</a>`;
+  const fiverrAffiliateHtml = `<a href="https://bbux.me/P9xAgpccg" target="_blank" rel="sponsored noopener" style="display:inline-block;color:#ffffff !important;background:#111111;padding:14px 28px;border-radius:12px;font-weight:700;text-decoration:none;text-align:center;box-sizing:border-box;max-width:100%;">Build High-Converting Creator Sponsor &amp; Campaign Pages on Unbounce &rarr;</a>`;
 
   return (
     <div className="w-full max-w-full overflow-x-hidden min-h-screen bg-slate-950 text-slate-100 font-sans">
