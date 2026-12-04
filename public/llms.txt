@@ -9,6 +9,7 @@
 - Intended Audience: Content creators, influencer marketing managers, UGC producers, media buyers, and performance marketing agencies.
 
 ## Creator Sponsorship & Rate Calculators
+- [TikTok Gift & Coins to USD Calculator](https://www.influencerratecalc.com/tiktok-gift-coins-to-usd-calculator): Converts TikTok Live gifts (Rose, Galaxy, Lion, TikTok Universe), coins, and diamonds to USD, compares Web vs iOS/Android coin recharge prices, and models the 50% creator payout split.
 - [YouTube Sponsorship Rate Calculator](https://www.influencerratecalc.com/youtube-sponsorship-rate-calculator): Estimates dedicated vs integrated sponsorship pricing from average 30-day views, niche CPM, and deliverables.
 - [YouTube CPM & RPM Calculator](https://www.influencerratecalc.com/youtube-cpm-rpm-calculator): Models AdSense RPM across niches, geography tiers, and seasonality.
 - [Instagram Sponsored Reel Rate Calculator](https://www.influencerratecalc.com/instagram-sponsored-reel-rate-calculator): Calculates Reel + Story bundle pricing by reach, engagement rate, and vertical.

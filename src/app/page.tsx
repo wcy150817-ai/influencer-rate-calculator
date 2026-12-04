@@ -87,35 +87,35 @@ export default function HomePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
-      <header className="border-b border-slate-800 bg-slate-950/95 backdrop-blur sticky top-0 z-40">
+      <header className="border-b border-slate-200 bg-white/95 backdrop-blur sticky top-0 z-40">
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
           <Link href="/" className="flex items-center gap-2.5">
-            <div className="w-9 h-9 rounded-xl bg-gradient-to-tr from-fuchsia-500 to-cyan-400 flex items-center justify-center text-slate-950 shadow-lg shadow-fuchsia-500/20">
+            <div className="w-9 h-9 rounded-xl bg-gradient-to-tr from-sky-600 to-rose-500 flex items-center justify-center text-white shadow-sm">
               <DollarSign className="w-5 h-5 font-bold" />
             </div>
             <div>
-              <span className="font-extrabold text-lg text-white tracking-tight">InfluencerRate</span>
-              <span className="text-cyan-400 font-extrabold text-lg">Calc</span>
+              <span className="font-extrabold text-lg text-slate-900 tracking-tight">InfluencerRate</span>
+              <span className="text-sky-600 font-extrabold text-lg">Calc</span>
             </div>
           </Link>
 
-          <nav className="hidden md:flex items-center gap-5 text-xs font-semibold text-slate-300">
-            <Link href="/first-brand-deal-pitch-guide-small-creators" className="text-fuchsia-300 hover:text-fuchsia-200">
-              First Brand Deal Guide
+          <nav className="hidden md:flex items-center gap-5 text-xs font-bold text-slate-600">
+            <Link href="/tiktok-gift-coins-to-usd-calculator" className="text-rose-600 hover:text-rose-700">
+              TikTok Gift &amp; Coins
             </Link>
-            <Link href="/youtube-sponsorship-rate-calculator" className="hover:text-cyan-300">
+            <Link href="/first-brand-deal-pitch-guide-small-creators" className="hover:text-sky-600">
+              First Brand Deal
+            </Link>
+            <Link href="/youtube-sponsorship-rate-calculator" className="hover:text-sky-600">
               YouTube Rates
             </Link>
-            <Link href="/tiktok-vs-ig-reels-cpv" className="hover:text-cyan-300">
-              TikTok &amp; Reels
-            </Link>
-            <Link href="/influencer-usage-rights-exclusivity-buyout-calculator" className="hover:text-cyan-300">
+            <Link href="/influencer-usage-rights-exclusivity-buyout-calculator" className="hover:text-sky-600">
               Usage Rights
             </Link>
           </nav>
 
           <div className="hidden sm:flex items-center gap-2">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-400/30">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">
               <ShieldCheck className="w-3.5 h-3.5" />
               100% Free &amp; Browser-Local
             </span>
@@ -123,50 +123,91 @@ export default function HomePage() {
         </div>
       </header>
 
-      <section className="relative overflow-hidden bg-slate-950 text-white border-b border-slate-800 py-14 sm:py-20">
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(217,70,239,0.22),transparent_48%),radial-gradient(circle_at_bottom_left,rgba(6,182,212,0.20),transparent_46%)]" />
-        <div className="relative max-w-6xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <section className="relative overflow-hidden bg-gradient-to-br from-sky-50 via-white to-rose-50/70 text-slate-900 border-b border-slate-200 py-12 sm:py-16">
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(14,165,233,0.12),transparent_48%),radial-gradient(circle_at_bottom_left,rgba(244,63,94,0.10),transparent_46%)]" />
+        <div className="relative max-w-6xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           <div className="lg:col-span-7 space-y-5">
-            <div className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold bg-fuchsia-500/15 text-fuchsia-300 border border-fuchsia-400/30">
-              <Sparkles className="w-3.5 h-3.5" /> 2026 Creator Sponsorship &amp; UGC Pricing Suite
+            <div className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-extrabold bg-sky-100/80 text-sky-800 border border-sky-200">
+              <Sparkles className="w-3.5 h-3.5" /> 2026 Bright Creator Pricing &amp; Monetization Suite
             </div>
-            <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight">
+            <h1 className="text-3xl sm:text-5xl font-black text-slate-900 tracking-tight leading-tight">
               How Much Should You Charge for a Sponsored Post?
             </h1>
-            <p className="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
-              Whether you just hit 2,000 followers and got your first &quot;free product&quot; DM or you manage six-figure YouTube and newsletter ad buys—model fair CPM rates, usage rights add-ons, and ready-to-send pitch emails in seconds.
+            <p className="text-base sm:text-lg text-slate-600 max-w-2xl leading-relaxed">
+              Whether you just hit 2,000 followers and got your first &quot;free product&quot; DM, want to check your TikTok Live gift payout, or manage YouTube &amp; newsletter sponsorships—model fair CPM rates, usage rights, and creator earnings in seconds.
             </p>
             <div className="flex flex-wrap gap-3 pt-1">
               <Link
-                href="/first-brand-deal-pitch-guide-small-creators"
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl font-extrabold text-sm bg-gradient-to-r from-fuchsia-500 to-cyan-400 text-slate-950 hover:opacity-95 transition shadow-lg shadow-fuchsia-500/20"
+                href="/tiktok-gift-coins-to-usd-calculator"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl font-extrabold text-sm bg-gradient-to-r from-sky-600 to-rose-500 text-white hover:opacity-95 transition shadow-md shadow-sky-500/15"
               >
-                Under 10K Followers? First Paid Deal Playbook <ArrowRight className="w-4 h-4" />
+                New: TikTok Gift &amp; Coins to USD Calculator <ArrowRight className="w-4 h-4" />
               </Link>
               <Link
-                href="/ugc-video-ad-production-cost"
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl font-bold text-sm bg-slate-900 text-slate-100 border border-slate-700 hover:border-cyan-400/60 transition"
+                href="/first-brand-deal-pitch-guide-small-creators"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl font-bold text-sm bg-white text-slate-800 border border-slate-300 hover:border-sky-500 hover:text-sky-700 transition shadow-xs"
               >
-                UGC Video Pricing Calculator
+                Under 10K? First Paid Deal Guide
               </Link>
             </div>
-            <p className="text-xs text-slate-400 leading-relaxed">
-              <strong className="text-slate-200">Editorial &amp; Affiliate Disclosure:</strong> All rate calculators run 100% free in your browser using transparent CPM and production-hour formulas. Some creator gear and software guides include sponsored partner links at no extra cost to you.
+            <p className="text-xs text-slate-500 leading-relaxed">
+              <strong className="text-slate-700">Editorial &amp; Affiliate Disclosure:</strong> All 24 calculators run 100% free in your browser using transparent CPM, production-hour, and platform-split formulas. Some software guides include partner links at no extra cost to you.
             </p>
           </div>
 
           <div className="lg:col-span-5">
-            <div className="relative rounded-2xl overflow-hidden border border-fuchsia-400/30 shadow-2xl shadow-fuchsia-950/60 bg-slate-900">
-              <img
-                src="/images/irc-hero-creator-studio.jpg"
-                alt="Dark neon creator studio with mirrorless cinema camera on carbon tripod and broadcast podcast microphone lit by cyan and magenta LED tubes"
-                width={1440}
-                height={810}
-                className="w-full h-auto object-cover block"
-              />
-              <div className="p-4 bg-slate-900/95 border-t border-slate-800 flex items-center justify-between text-xs text-slate-300">
-                <span className="font-semibold text-cyan-300">23 Free Creator Calculators</span>
-                <span>YouTube &bull; TikTok &bull; Reels &bull; UGC</span>
+            <div className="rounded-3xl border border-slate-200 bg-white p-5 sm:p-6 shadow-lg shadow-slate-200/70 space-y-4">
+              <div className="flex items-center justify-between border-b border-slate-100 pb-3">
+                <div>
+                  <div className="text-xs font-extrabold uppercase tracking-wider text-sky-700">
+                    Popular Creator Calculators
+                  </div>
+                  <div className="text-base font-black text-slate-900">24 Free Browser-Local Tools</div>
+                </div>
+                <span className="px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">
+                  2026 Updated
+                </span>
+              </div>
+
+              <div className="space-y-2.5">
+                <Link
+                  href="/tiktok-gift-coins-to-usd-calculator"
+                  className="block rounded-2xl border border-rose-200 bg-rose-50/60 hover:bg-rose-50 p-3.5 transition"
+                >
+                  <div className="flex items-center justify-between">
+                    <span className="text-sm font-extrabold text-slate-900">TikTok Gift &amp; Coins to USD</span>
+                    <span className="text-[11px] font-bold text-rose-700">NEW &rarr;</span>
+                  </div>
+                  <p className="text-xs text-slate-600 mt-0.5">
+                    Convert Rose, Galaxy, Lion &amp; Universe gifts, compare Web vs iOS coin prices &amp; 50% payout.
+                  </p>
+                </Link>
+
+                <Link
+                  href="/youtube-sponsorship-rate-calculator"
+                  className="block rounded-2xl border border-slate-200 bg-slate-50/70 hover:border-sky-300 hover:bg-sky-50/40 p-3.5 transition"
+                >
+                  <div className="flex items-center justify-between">
+                    <span className="text-sm font-extrabold text-slate-900">YouTube Sponsorship Rate</span>
+                    <span className="text-[11px] font-bold text-sky-700">Open &rarr;</span>
+                  </div>
+                  <p className="text-xs text-slate-600 mt-0.5">
+                    Median-view CPM modeling for integrated reads, dedicated videos &amp; pinned links.
+                  </p>
+                </Link>
+
+                <Link
+                  href="/influencer-usage-rights-exclusivity-buyout-calculator"
+                  className="block rounded-2xl border border-slate-200 bg-slate-50/70 hover:border-sky-300 hover:bg-sky-50/40 p-3.5 transition"
+                >
+                  <div className="flex items-center justify-between">
+                    <span className="text-sm font-extrabold text-slate-900">Usage Rights &amp; Whitelisting</span>
+                    <span className="text-[11px] font-bold text-sky-700">Open &rarr;</span>
+                  </div>
+                  <p className="text-xs text-slate-600 mt-0.5">
+                    Price 30/90/365-day Spark Ads, Meta Partnership Ads &amp; raw footage buyouts fairly.
+                  </p>
+                </Link>
               </div>
             </div>
           </div>
@@ -291,7 +332,7 @@ export default function HomePage() {
         >
           <div className="space-y-1">
             <p className="text-xs font-bold text-indigo-600 uppercase tracking-wider">
-              Complete Tool Directory (23 Calculators &amp; Playbooks)
+              Complete Tool Directory (24 Calculators &amp; Playbooks)
             </p>
             <h2 className="text-xl md:text-2xl font-black text-slate-900">
               Specialized Sponsorship, Usage Rights &amp; Paid Media Calculators
@@ -307,6 +348,7 @@ export default function HomePage() {
                 1. Creator Sponsorship &amp; Platform Rate Calculators
               </h3>
               <ul className="space-y-2 text-sm">
+                <li><Link href="/tiktok-gift-coins-to-usd-calculator" className="text-rose-700 hover:underline font-bold block">TikTok Live Gift &amp; Coins to USD Calculator (New)</Link></li>
                 <li><Link href="/first-brand-deal-pitch-guide-small-creators" className="text-indigo-700 hover:underline font-medium block">Small Creator First Paid Brand Deal Pitch Guide (Under 10K)</Link></li>
                 <li><Link href="/youtube-sponsorship-rate-calculator" className="text-indigo-700 hover:underline font-medium block">YouTube Sponsorship Rate Calculator</Link></li>
                 <li><Link href="/youtube-cpm-rpm-calculator" className="text-indigo-700 hover:underline font-medium block">YouTube CPM &amp; RPM Revenue Calculator</Link></li>
@@ -455,9 +497,9 @@ export default function HomePage() {
         </section>
       </main>
 
-      <footer className="border-t border-slate-800 bg-slate-950 py-10 text-center text-xs text-slate-400">
+      <footer className="border-t border-slate-200 bg-white py-10 text-center text-xs text-slate-500">
         <div className="max-w-6xl mx-auto px-4 space-y-2">
-          <p className="text-slate-200 font-semibold">© 2026 InfluencerRateCalc. Built for creators, talent managers, and independent publishers.</p>
+          <p className="text-slate-700 font-semibold">© 2026 InfluencerRateCalc. Built for creators, talent managers, and independent publishers.</p>
           <p>
             Calculators provide illustrative pricing formulas based on CPM, production labor, and usage licensing structure. Always verify contract terms and FTC disclosure rules before publishing sponsored content.
           </p>

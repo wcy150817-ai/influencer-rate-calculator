@@ -4,9 +4,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
       url: "https://www.influencerratecalc.com",
-      lastModified: "2026-11-26",
+      lastModified: "2026-12-04",
       changeFrequency: "weekly",
       priority: 1.0,
+    },
+    {
+      url: "https://www.influencerratecalc.com/tiktok-gift-coins-to-usd-calculator",
+      lastModified: "2026-12-04",
+      changeFrequency: "weekly",
+      priority: 0.95,
     },
     {
       url: "https://www.influencerratecalc.com/first-brand-deal-pitch-guide-small-creators",
