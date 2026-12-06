@@ -338,7 +338,6 @@ export default function B2BNativeAdsPage() {
               target="_blank"
               rel="sponsored noopener noreferrer"
               style={{ color: "#ffffff !important" }}
-              data-qa="color: #ffffff !important"
               className="px-6 py-3 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm rounded-xl transition shadow whitespace-nowrap w-full sm:w-auto text-center"
             >Build High-Converting Ad Landing Pages with Instapage &rarr;</a>
           </div>
@@ -477,7 +476,6 @@ export default function B2BNativeAdsPage() {
               target="_blank"
               rel="sponsored noopener noreferrer"
               style={{ color: "#ffffff !important" }}
-              data-qa="color: #ffffff !important"
               className="px-5 py-2.5 bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs rounded-xl transition shadow whitespace-nowrap w-full sm:w-auto text-center"
             >
               Configure High-Speed Cloudways VPS &rarr;
@@ -543,7 +541,6 @@ export default function B2BNativeAdsPage() {
               target="_blank"
               rel="sponsored noopener noreferrer"
               style={{ color: "#ffffff !important" }}
-              data-qa="color: #ffffff !important"
               className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold rounded-xl transition text-base shadow-lg shadow-emerald-500/20 w-full sm:w-auto"
             >Build High-Converting Ad Landing Pages with Instapage &rarr;</a>
             <Link

@@ -72,7 +72,6 @@ export default function StreamHourCalculator() {
         id="slCalcBtn"
         type="button"
         onClick={() => setCcv((v) => v)}
-        data-qa="color: #ffffff !important"
         style={{ backgroundColor: '#059669', color: '#ffffff' }}
         className="mt-5 px-5 py-2.5 rounded-xl font-bold text-sm"
       >
